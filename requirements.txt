@@ -1,0 +1,10 @@
+numpy
+pandas
+streamlit
+streamlit-autorefresh
+plotly
+scikit-learn
+matplotlib
+ultralytics
+Pillow
+joblib
